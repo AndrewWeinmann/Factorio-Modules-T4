@@ -11,3 +11,15 @@ for _, family in pairs(moduleFamilies) do
         end
     end
 end
+
+local requireSpaceScience = settings.startup["t4-modules-require-space-science"]
+if not mods["space-age"] and requireSpaceScience and requireSpaceScience.value then
+    local spaceSciencePrerequisite = data.raw.technology["space-science-pack"] and "space-science-pack" or "rocket-silo"
+    for _, family in pairs(moduleFamilies) do
+        local technology = data.raw.technology[family .. "-module-4"]
+        if technology then
+            table.insert(technology.unit.ingredients, {"space-science-pack", 1})
+            table.insert(technology.prerequisites, spaceSciencePrerequisite)
+        end
+    end
+end

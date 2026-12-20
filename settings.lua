@@ -59,6 +59,19 @@ data:extend{
     }
 }
 
+-- Research Settings --
+if not mods["space-age"] then
+    data:extend{
+        {
+            name = 't4-modules-require-space-science',
+            setting_type = 'startup',
+            type = 'bool-setting',
+            order = '0[research]-a[space-science]',
+            default_value = true
+        }
+    }
+end
+
 -- Quality Settings --
 if mods["quality"] then
     data:extend{
