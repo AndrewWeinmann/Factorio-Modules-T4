@@ -6,7 +6,7 @@ data:extend{
         type = 'double-setting',
         order = 'a[speed]-a[consumption]',
         default_value = 0.8,
-        minimum_value = 0.7,
+        minimum_value = 0,
         maximum_value = 10
     }, {
         name = 't4-modules-speed-item-effect-speed',
@@ -30,7 +30,7 @@ data:extend{
         type = 'double-setting',
         order = 'c[productivity]-a[consumption]',
         default_value = 1,
-        minimum_value = 0.8,
+        minimum_value = 0,
         maximum_value = 10
     }, {
         name = 't4-modules-productivity-item-effect-speed',
@@ -39,7 +39,7 @@ data:extend{
         order = 'c[productivity]-d[speed]',
         default_value = -0.2,
         minimum_value = -10,
-        maximum_value = -0.15
+        maximum_value = 0
     }, {
         name = 't4-modules-productivity-item-effect-productivity',
         setting_type = 'startup',
@@ -54,7 +54,7 @@ data:extend{
         type = 'double-setting',
         order = 'c[productivity]-b[pollution]',
         default_value = 0.14,
-        minimum_value = 0.1,
+        minimum_value = 0,
         maximum_value = 10
     }
 }
@@ -69,7 +69,7 @@ if mods["quality"] then
             order = 'a[speed]-b[quality]',
             default_value = -0.04,
             minimum_value = -1,
-            maximum_value = -0.025
+            maximum_value = 0
         } , {
             name = 't4-modules-quality-item-effect-quality',
             setting_type = 'startup',
@@ -85,7 +85,7 @@ if mods["quality"] then
             order = 'd[quality]-b[speed]',
             default_value = -0.05,
             minimum_value = -1,
-            maximum_value = -0.05
+            maximum_value = 0
         }
     }
 end
