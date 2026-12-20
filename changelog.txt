@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.3.0
+Date: 2026-12-20
+  Features:
+    - require space science for tier 4 modules without Space Age ([#19](https://github.com/AndrewWeinmann/Factorio-Modules-T4/issues/19))
+---------------------------------------------------------------------------------------------------
 Version: 2.2.5
 Date: 2026-12-20
   Bugfixes:
